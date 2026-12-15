@@ -1,0 +1,9 @@
+.venv/
+.posit/
+.ipynb_checkpoints/
+__pycache__/
+.env
+.env.*
+README.html
+README_files/
+Untitled-1_cell*.png
