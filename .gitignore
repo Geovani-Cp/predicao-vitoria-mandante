@@ -1,9 +1,11 @@
 .venv/
+.venv-repro/
 .posit/
 .ipynb_checkpoints/
 __pycache__/
 .env
 .env.*
+dados_locais/
 README.html
 README_files/
 Untitled-1_cell*.png

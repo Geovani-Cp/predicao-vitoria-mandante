@@ -1,0 +1,19 @@
+[project]
+name = "analise-predicao-futebol"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "jinja2",
+    "matplotlib==3.11.1",
+    "numpy==2.4.6",
+    "pandas==3.0.5",
+    "scikit-learn==1.9.1",
+    "scipy==1.17.1",
+    "seaborn==0.13.2",
+    "statsmodels==0.15.0",
+    "xgboost==3.2.0",
+    "yellowbrick==1.5",
+]
+
+[dependency-groups]
+dev = ["ipykernel", "nbconvert"]
